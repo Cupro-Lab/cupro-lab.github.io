@@ -79,3 +79,10 @@ h2 { font-size: 20px; margin: 48px 0 16px; }
   .contact dd { margin-bottom: 16px; }
   .news li { flex-direction: column; gap: 0; }
 }
+
+/* icon */
+.logo { display: inline-flex; align-items: center; gap: 10px; }
+.logo img { width: 32px; height: 32px; border-radius: 50%; }
+.avatar { object-fit: cover; border: 2px solid var(--accent); }
+.eyebrow { display: flex; align-items: center; gap: 12px; }
+.hero-icon { width: 48px; height: 48px; border-radius: 50%; border: 2px solid var(--accent); }
