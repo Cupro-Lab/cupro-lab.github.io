@@ -111,3 +111,9 @@ h2::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg
 .site-footer a { color: var(--gold); }
 body { min-height: 100vh; display: flex; flex-direction: column; }
 main { flex: 1; width: 100%; }
+
+/* font: Hannari Mincho (subset, IPA Font License - see assets/fonts/LICENSE.txt) */
+@font-face { font-family: "CuproLabMincho"; src: url("fonts/site-mincho.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+body, h1, h2, h3, .logo, .pname { font-family: "CuproLabMincho", "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", serif; }
+h1, h2, h3, .logo, .pname, .btn, .contact dt { font-weight: 400; }
+body { letter-spacing: .03em; }

@@ -1,0 +1,8 @@
+site-mincho.woff2 is a subset of "Hannari Mincho" (HannariMincho-Regular),
+renamed to "CuproLabMincho" as a derived program.
+
+Original copyright:
+Copyright(c) Information-technology Promotion Agency, Japan (IPA), 2003-2010.
+
+This font is distributed under the IPA Font License Agreement v1.0:
+http://ipafont.ipa.go.jp/ipa_font_license_v1.html
